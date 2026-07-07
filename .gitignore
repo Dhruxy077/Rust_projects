@@ -1,0 +1,9 @@
+# Ignore all target directories in any subfolder
+**/target/
+
+# Ignore Cargo backup files
+**/*.rs.bk
+
+# Optional: Ignore OS-specific files
+.DS_Store
+Thumbs.db
